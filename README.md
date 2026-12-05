@@ -1,29 +1,44 @@
-# Python-Practice
-A collection of Python programs, practice exercises, and beginner coding challenges. 
+# Python Practice 🐍
 
-# Day 1 – Python Variables and Data Types
+A collection of Python programs, coding exercises, and concepts I'm learning as a beginner.
 
-## What I Learned
+## 📚 Learning Progress
 
-In this lesson, we explored Python variables and four basic data types.
+### Day 1 – Variables and Data Types
+**Topics covered:**
+- Variables
+- String (`str`)
+- Integer (`int`)
+- Float (`float`)
+- Boolean (`bool`)
+- `print()` and `type()`
 
-### 1. Variables
-Variables are used to store data in a program.
+**Program:** `01_Basics/variables_datatypes.py`
 
-### 2. Data Types
+### Day 2 – Input, Output and Type Conversion
 
-| Data Type | Description | Example |
-|---|---|---|
-| String (str) | Stores text | `"Hello"` |
-| Integer (int) | Stores whole numbers | `20` |
-| Float (float) | Stores decimal numbers | `8.5` |
-| Boolean (bool) | Stores True or False | `True` |
+**Topics covered:**
+- `input()` – Accepting user input
+- `print()` – Displaying output
+- `int()` – Integer conversion
+- `float()` – Float conversion
+- `str()` – String conversion
+- `type()` – Identifying data types
 
-### 3. Built-in Functions
-- `print()` – Displays output.
-- `type()` – Identifies the data type of a variable.
+**Practical exercises:**
+- Taking user details as input
+- Performing basic calculations
+- Converting input values into appropriate data types
+- Displaying results using Python
 
-## Practice
-Try creating your own variables using all four data types and display their values and types.
+**Key Learning:** Python's `input()` function returns a string by default. Type conversion is required when working with numerical inputs.
 
-**Learning Goal:** Understand how Python stores different kinds of data.
+**Program:** `02_Input_Output/input_output_type_conversion.py`
+
+---
+
+## 🎯 Goal
+
+To strengthen my Python programming fundamentals through consistent practice and gradually apply these concepts to real-world projects, including Cloudy AI.
+
+*Learning step by step, one program at a time.*
