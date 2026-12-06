@@ -1,4 +1,4 @@
-# Python Practice 🐍
+# Python Practice 
 
 A collection of Python programs, coding exercises, and concepts I'm learning as a beginner.
 
@@ -37,8 +37,31 @@ A collection of Python programs, coding exercises, and concepts I'm learning as 
 
 ---
 
-## 🎯 Goal
+Day 3 – Python Operators 
 
-To strengthen my Python programming fundamentals through consistent practice and gradually apply these concepts to real-world projects, including Cloudy AI.
+Topics Covered:
 
-*Learning step by step, one program at a time.*
+- Arithmetic Operators ("+", "-", "*", "/", "//", "%", "**")
+- Comparison Operators ("==", "!=", ">", "<", ">=", "<=")
+- Logical Operators ("and", "or", "not")
+- Assignment Operators ("=", "+=", "-=", "*=", "/=")
+- Membership Operators ("in", "not in")
+- Identity Operators ("is", "is not")
+- Operator Precedence
+
+Practical Exercises:
+
+- Performing mathematical calculations.
+- Comparing values using comparison operators.
+- Combining multiple conditions using logical operators.
+- Updating variable values using assignment operators.
+- Checking elements in Python lists.
+- Implementing basic login risk analysis using Python conditions.
+
+Key Learning:
+
+Python operators help perform calculations, compare values, and build logical conditions for decision-making.
+
+Program: "03_Operators/operators.py"
+
+---
