@@ -65,3 +65,31 @@ Python operators help perform calculations, compare values, and build logical co
 Program: "03_Operators/operators.py"
 
 ---
+Day 4 – Conditional Statements
+
+Topics Covered:
+
+- "if" statement
+- "if-else" statement
+- "if-elif-else" statement
+- Nested if statements
+- Conditional expressions
+- Decision-making using logical operators
+
+Practical Exercises:
+
+- Checking whether a number is even or odd.
+- Checking voting eligibility.
+- Calculating grades based on marks.
+- Implementing nested conditions.
+- Creating a basic login risk detection example.
+
+Key Learning:
+
+Conditional statements allow Python programs to make decisions and execute different blocks of code based on specified conditions.
+
+Cloudy AI Application:
+
+Explored basic rule-based login risk detection using conditional statements and logical operators.
+
+Program: "conditional_statements.py"
