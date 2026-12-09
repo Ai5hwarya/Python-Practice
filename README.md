@@ -93,3 +93,34 @@ Cloudy AI Application:
 Explored basic rule-based login risk detection using conditional statements and logical operators.
 
 Program: "conditional_statements.py"
+
+Day 5 – Python Loops
+
+Topics Covered
+
+- Introduction to loops
+- "for" loop
+- "while" loop
+- "range()" function
+- Iterating through lists
+- "break" statement
+- "continue" statement
+- "pass" statement
+- Difference between "for" and "while" loops
+
+Key Learnings
+
+- Learned how to execute statements repeatedly.
+- Practised iterating through lists and number sequences.
+- Understood how to control loop execution using "break" and "continue".
+- Applied loops to a simple login monitoring example inspired by Cloudy AI.
+
+Practical Application
+
+Used a "for" loop to process multiple login attempts and identify suspicious activity.
+
+Python File
+
+"05_Loops/loops.py"
+
+Status: Completed Day 5 of Python learning.
