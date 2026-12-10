@@ -124,3 +124,46 @@ Python File
 "05_Loops/loops.py"
 
 Status: Completed Day 5 of Python learning.
+Python Practice | Day 6 – Functions
+
+Today, I learned about Functions in Python.
+
+📌 Topics Covered
+
+- Creating functions using "def"
+- Calling a function
+- Functions with parameters
+- Passing arguments
+- Using the "return" statement
+- Default parameters
+
+💻 Practice Examples
+
+1. Creating a simple greeting function.
+2. Passing a name as an argument.
+3. Performing addition using parameters.
+4. Returning multiplication results.
+5. Using default parameter values.
+
+🧠 Key Learning
+
+A function is a reusable block of code that performs a specific task.
+
+Why use functions?
+
+- Code reusability
+- Avoid code repetition
+- Better code organization
+- Easier debugging and maintenance
+
+📝 Syntax
+
+def function_name(parameters):
+    # statements
+    return result
+
+function_name(arguments)
+
+Day 6 Completed! 🚀
+
+#Python #PythonProgramming #100DaysOfCode #LearningPython
